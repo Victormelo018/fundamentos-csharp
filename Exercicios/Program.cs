@@ -1,0 +1,22 @@
+﻿using Exercicios;
+
+//WhileEx01.Executar();
+//WhileEx02.Executar();
+//WhileEx03.Executar();
+//WhileEx04.Executar();
+//WhileEx05.Executar();
+//WhileEx06.Executar();
+//inputandoutput01.Executar();
+//operadores01.Executar();
+//Ifelse01.Executar();
+//OperadoresAtribuicao.Executar();
+//OperadoresRelacionais.Executar();
+//OperadoresLogicos.Executar();
+//JogodeDados.Executar();
+//CalculadoraGorjetas.Executar();
+//CalculadoraSimples.Executar();
+//Switch.Executar();
+//ForEx01.Executar();
+//ForeachEx01.executar();
+//ArrayEx01.executar();
+ListEx01.Executar();
